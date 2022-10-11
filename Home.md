@@ -9,3 +9,9 @@ Welcome to the Halp wiki!
 * Reviews
 * Map
 
+## Instructors
+* Brad: bradsimpson213
+* John: jwily
+* David N: hisownspace
+* Cesar: 171cas
+* David R: 9ziggy9
