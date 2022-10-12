@@ -24,7 +24,7 @@
 * Require Authentication: true
 * Request
 * Method: GET
-* URL: “/api/business/:businessId”
+* URL: “/api/businesses/:businessId”
 * Body: None
 
 * Response
@@ -121,7 +121,7 @@
 * Require Authentication: true
 * Request
 * Method: PUT
-* URL: “/api/business/:businessId”
+* URL: “/api/businesses/:businessId”
 * Body: 
 `{
   "ownerId": 1,
@@ -179,7 +179,7 @@
 * Require Authentication: true
 * Request
 * Method: DELETE
-* URL: “/api/business/:businessId”
+* URL: “/api/businesses/:businessId”
 * Body: None
 * Successful Response:
 `{Status Code: 200}`
@@ -195,7 +195,7 @@
 * Require Authentication: true
 * Request
 * Method: POST
-* URL: “/api/business/:businessId”
+* URL: “/api/businesses/:businessId”
 * Body: 
  `{
       "review": "This was a delicious place!",
@@ -224,7 +224,7 @@
 * Require Authentication: False
 * Request
 * Method: GET
-* URL: “/api/business/:businessId/reviews”
+* URL: “/api/businesses/:businessId/reviews”
 * Body: None
 
 * Response
