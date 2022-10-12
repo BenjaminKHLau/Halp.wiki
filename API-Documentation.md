@@ -19,7 +19,6 @@
   "username": "JohnSmith"
 }
 `
-***
 
 ## Get the Selected Business
 * Require Authentication: true
