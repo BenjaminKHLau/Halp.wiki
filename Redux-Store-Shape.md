@@ -22,9 +22,19 @@ store = {
      review: {
         Business: {
            address,
+           businessImageUrl,
+           category,
+           city,
+           contact,
+           description,
+           id,
+           name,
+           ownerId,
+           state
         },
         User: {
-        
+           email,
+           username
         },
         businessId,
         id,
@@ -33,5 +43,6 @@ store = {
         stars,
         userId
      }
-  }
+  },
+  categories: ["category 1", "category 2", "category 3", "etc"]
 }
