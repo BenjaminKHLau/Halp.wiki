@@ -29,6 +29,6 @@
 * Due to the nature of this particular feature, users are only allowed to Create a Category.
 * Users can see all created categories on the bottom of the Home page and when Creating a new Business
 
-*** Search 
+### Search 
 * Users are able to search for businesses via the search bar on top of the page
 * Users can also search by clicking a Category on the bottom of the home page.
