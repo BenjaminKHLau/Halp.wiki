@@ -1,4 +1,4 @@
-# Welcome to the BenBnB wiki!
+# Welcome to the Halp wiki!
 
 ## Features:
 ### Sign Up and Log In
